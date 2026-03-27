@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Areeb Edits</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #000000, #0f172a);
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 20px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* GLOW TEXT */
+.glow {
+    color: #fff;
+    text-shadow: 0 0 10px red, 0 0 20px red, 0 0 30px red;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* SUB COUNT */
+.counter {
+    font-size: 28px;
+    color: red;
+    margin: 10px 0;
+}
+
+/* BUTTON */
+.btn {
+    background: red;
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header class="glow">
+?? Areeb Edits
+</header>
+
+<section class="hero">
+    <h1 class="glow">?? Viral Editing Zone</h1>
+
+    <div class="counter">Subscribers: 364</div>
+
+    <button class="btn" onclick="subscribe()">Subscribe Now</button>
+</section>
+
+<section class="gallery">
+
+<div class="card" onclick="openEdit('https://www.youtube.com/shorts/ilth6gr7Fqo')">
+    <h3>Edit 1</h3>
+</div>
+
+<div class="card" onclick="openEdit('https://www.youtube.com/shorts/L_3oRdtf0-I')">
+    <h3>Edit 2</h3>
+</div>
+
+<div class="card" onclick="openEdit('https://www.youtube.com/shorts/rIXTATCaUGM')">
+    <h3>Edit 3</h3>
+</div>
+
+</section>
+
+<footer>
+? DM at: <span class="glow">qariareeb366@gmail.com</span><br>
+?? Web Designer: MR FAUD
+</footer>
+
+<script>
+function subscribe() {
+    window.open("https://www.youtube.com/@MrAreebEdit-77", "_blank");
+}
+
+function openEdit(link) {
+    window.open(link, "_blank");
+}
+</script>
+
+</body>
+</html>
